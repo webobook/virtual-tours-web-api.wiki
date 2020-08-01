@@ -61,7 +61,7 @@ or with With jQuery
 <p><strong>Step 2-2: </strong>Follow these steps to get API keys and verify the application:</p>
 
 <ol>
-  <li>Go to the <a target="_blank" href="http://webobook.com/register-domain"><strong>API Keys</strong></a> tab in <strong>Account settings</strong>.</li>
+  <li>Go to the <a href="http://webobook.com/register-domain" target="_blank"><strong>API Keys</strong></a> tab in <strong>Account settings</strong>.</li>
   <li>In the <strong>Domain name</strong> field, enter the name of the domain for which you want to generate API keys.</li>
   <li>Click <strong>Add</strong> to generate API keys for the specified domain.</li>
   <li>From the list below, copy the first API key from the <strong>View token</strong> column and paste it in place of <code><span class="s">"VIEW_API_KEY"</span></code>  in the two JS links you placed on your site.</li>
