@@ -39,7 +39,7 @@ Copy and paste the <code class="highlighter-rouge">&lt;link&gt;</code> styles in
 
 ### Step 2: Add the JS links, authenticate the application and specify the language
 
-<p><strong>Step 2-1: </strong> Step 2-1: Place the following <code class="highlighter-rouge">&lt;script&gt;</code> at the bottom of your pages, just before the closing <code class="highlighter-rouge">&lt;/body&gt;</code> tag, to enable them. <br>
+<p><strong>Step 2-1: </strong> Place the following <code class="highlighter-rouge">&lt;script&gt;</code> at the bottom of your pages, just before the closing <code class="highlighter-rouge">&lt;/body&gt;</code> tag, to enable them. <br>
 </p>
 
 <p>Important!</p>
