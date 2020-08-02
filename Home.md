@@ -393,3 +393,116 @@ Dependencies: <span class="na">showIFrame</span> must be <code><span class="s">f
 &lt;/<span style="color: #2f6f9f;">body</span>&gt;
 &lt;/<span style="color: #2f6f9f;">html</span>&gt;
 </pre></figure>
+
+## Integration in portals with multi-user access.
+
+<p>The EvoVR API can be integrated into multi-user applications. To separate individual users you need to submit the <strong>user id </strong> in place of <code><span class="s">"EDIT_API_KEY"</span></code>.<br>
+It is recommended to use a hash function such as <code>hash("sha256", "EDIT_API_KEY");</code>.
+The minimum characters to be sent for  <code><span class="s">"EDIT_API_KEY"</span></code>, are 16.<br>
+The EvoVR API will prompt your individual users to create a WeboBook account and will connect each individual user to your client in the API.<br>
+In this way, each individual user will be able to independently manage their virtual tours.</p>
+
+## Examples
+
+<p>You can experiment with the examples below.<br>
+Be sure to generate API keys (if you havent already) for your domain and insert the appropriate key.</p>
+
+### Example of integrating EvoVR Editor without using the widget.
+
+<p>You can call EvoVR Editor from any html element with class <code><span class="s">"evovr-tour-editor"</span></code> and set <code><span class="na">showGadget=</span><span class="s">"false"</span></code>.</p>
+
+<figure class="highlight" style="background: #f8f8f8"><pre style="line-height: 125%"><span></span><span style="color: #BC7A00">&lt;!doctype html&gt;</span>
+&lt;<span style="color: #2f6f9f;">html</span>&gt;
+&lt;<span style="color: #2f6f9f;">head</span>&gt;
+&lt;<span style="color: #2f6f9f;">meta</span> <span style="color: #7D9029">charset</span><span style="color: #666666">=</span><span style="color: #BA2121">"utf-8"</span>&gt;
+&lt;<span style="color: #2f6f9f;">title</span>&gt;EvoVR-Editor:Test&lt;/<span style="color: #2f6f9f;">title</span>&gt;
+&lt;<span style="color: #2f6f9f;">link</span> <span style="color: #7D9029">rel</span><span style="color: #666666">=</span><span style="color: #BA2121">"stylesheet"</span> <span style="color: #7D9029">href</span><span style="color: #666666">=</span><span style="color: #BA2121">"https://webobook.com/css/evovr.css"</span>&gt;
+&lt;/<span style="color: #2f6f9f;">head</span>&gt;
+&lt;<span style="color: #2f6f9f;">body</span>&gt;
+&lt;<span style="color: #2f6f9f;">button</span> <span style="color: #7D9029">class</span><span style="color: #666666">=</span><span style="color: #BA2121">"evovr-tour-editor"</span> <span style="color: #7D9029">postid</span><span style="color: #666666">=</span><span style="color: #BA2121">"101"</span> <span style="color: #7D9029">showGadget</span><span style="color: #666666">=</span><span style="color: #BA2121">"false"</span> &gt;Open&lt;/<span style="color: #2f6f9f;">button</span>&gt;
+&lt;<span style="color: #2f6f9f;">script</span> <span style="color: #7D9029">src </span><span style="color: #666666">=</span> <span style="color: #BA2121">"https://webobook.com/asset/af:VIEW_API_KEY"</span>&gt;&lt;/<span style="color: #2f6f9f;">script</span>&gt;
+&lt;<span style="color: #2f6f9f;">script</span> <span style="color: #7D9029">src </span><span style="color: #666666">=</span> <span style="color: #BA2121">"https://webobook.com/api/asset/u:VIEW_API_KEY,EDIT_API_KEY,en"</span>&gt;&lt;/<span style="color: #2f6f9f;">script</span>&gt;
+&lt;/<span style="color: #2f6f9f;">body</span>&gt;
+&lt;/<span style="color: #2f6f9f;">html</span>&gt;
+</pre></figure>
+
+### Example of integrating EvoVR Editor using the widget.
+
+<p>You can use the widget, which includes an icon and a button below it, to open the EvoVR Editor.<br>
+The widget can be customized, display icon and button or just a button. You can change the color of the button from the preset ones.<br>
+You can see the widget setup options in the EvoVR Editor settings table.<br>
+The example below will visualize the widget with all possible attributes.</p>
+
+<figure class="highlight" style="background: #f8f8f8"><pre style="line-height: 125%"><span></span><span style="color: #BC7A00">&lt;!doctype html&gt;</span>
+&lt;<span style="color: #2f6f9f;">html</span>&gt;
+&lt;<span style="color: #2f6f9f;">head</span>&gt;
+&lt;<span style="color: #2f6f9f;">meta</span> <span style="color: #7D9029">charset</span><span style="color: #666666">=</span><span style="color: #BA2121">"utf-8"</span>&gt;
+&lt;<span style="color: #2f6f9f;">title</span>&gt;EvoVR-Editor:Test&lt;/<span style="color: #2f6f9f;">title</span>&gt;
+&lt;<span style="color: #2f6f9f;">link</span> <span style="color: #7D9029">rel</span><span style="color: #666666">=</span><span style="color: #BA2121">"stylesheet"</span> <span style="color: #7D9029">href</span><span style="color: #666666">=</span><span style="color: #BA2121">"https://webobook.com/css/evovr.css"</span>&gt;
+&lt;/<span style="color: #2f6f9f;">head</span>&gt;
+&lt;<span style="color: #2f6f9f;">body</span>&gt;
+&lt;<span style="color: #2f6f9f;">div</span> <span style="color: #7D9029">class</span><span style="color: #666666">=</span><span style="color: #BA2121">"evovr-tour-editor"</span> <span style="color: #7D9029">postid</span><span style="color: #666666">=</span><span style="color: #BA2121">"101"</span> <span style="color: #7D9029">showGadget</span><span style="color: #666666">=</span><span style="color: #BA2121">"true"</span> <span style="color: #7D9029">buttonColor</span><span style="color: #666666">=</span><span style="color: #BA2121">"gray"</span> <span style="color: #7D9029">showIcon</span><span style="color: #666666">=</span><span style="color: #BA2121">"true"</span> <span style="color: #7D9029">editText</span><span style="color: #666666">=</span><span style="color: #BA2121">"Edit tour"</span> <span style="color: #7D9029">createText</span><span style="color: #666666">=</span><span style="color: #BA2121">"Create a tour"</span> &gt;Open&lt;/<span style="color: #2f6f9f;">div</span>&gt;
+&lt;<span style="color: #2f6f9f;">script</span> <span style="color: #7D9029">src </span><span style="color: #666666">=</span> <span style="color: #BA2121">"https://webobook.com/asset/af:VIEW_API_KEY"</span>&gt;&lt;/<span style="color: #2f6f9f;">script</span>&gt;
+&lt;<span style="color: #2f6f9f;">script</span> <span style="color: #7D9029">src </span><span style="color: #666666">=</span> <span style="color: #BA2121">"https://webobook.com/api/asset/u:VIEW_API_KEY,EDIT_API_KEY,en"</span>&gt;&lt;/<span style="color: #2f6f9f;">script</span>&gt;
+&lt;/<span style="color: #2f6f9f;">body</span>&gt;
+&lt;/<span style="color: #2f6f9f;">html</span>&gt;
+</pre></figure>
+
+### Example of integrating EvoVR Player with direct loading of the virtual tour in Iframe.
+
+<p>If you want to load a virtual tour along with loading the page, you must set the <code><span class="na">showIFrame=</span><span class="s">"true"</span></code> attribute. This will load the virtual tour in Iframe while your page loads.</p>
+
+<figure class="highlight" style="background: #f8f8f8"><pre style="line-height: 125%"><span></span><span style="color: #BC7A00">&lt;!doctype html&gt;</span>
+&lt;<span style="color: #2f6f9f;">html</span>&gt;
+&lt;<span style="color: #2f6f9f;">head</span>&gt;
+&lt;<span style="color: #2f6f9f;">meta</span> <span style="color: #7D9029">charset</span><span style="color: #666666">=</span><span style="color: #BA2121">"utf-8"</span>&gt;
+&lt;<span style="color: #2f6f9f;">title</span>&gt;EvoVR-Player:Test&lt;/<span style="color: #2f6f9f;">title</span>&gt;
+&lt;<span style="color: #2f6f9f;">link</span> <span style="color: #7D9029">rel</span><span style="color: #666666">=</span><span style="color: #BA2121">"stylesheet"</span> <span style="color: #7D9029">href</span><span style="color: #666666">=</span><span style="color: #BA2121">"https://webobook.com/css/evovr-preview.css"</span>&gt;
+&lt;/<span style="color: #2f6f9f;">head</span>&gt;
+&lt;<span style="color: #2f6f9f;">body</span>&gt;
+&lt;<span style="color: #2f6f9f;">div</span> <span style="color: #7D9029">class</span><span style="color: #666666">=</span><span style="color: #BA2121">"evovr-tour-loader"</span> <span style="color: #7D9029">postid</span><span style="color: #666666">=</span><span style="color: #BA2121">"101"</span> <span style="color: #7D9029">showIFrame</span><span style="color: #666666">=</span><span style="color: #BA2121">"true"</span> <span style="color: #7D9029">style</span><span style="color: #666666">=</span><span style="color: #BA2121">"width:100%; height:100%"</span>&gt;&lt;/<span style="color: #2f6f9f;">div</span>&gt;
+&lt;<span style="color: #2f6f9f;">script</span> <span style="color: #7D9029">src </span><span style="color: #666666">=</span> <span style="color: #BA2121">"https://webobook.com/asset/af:VIEW_API_KEY"</span>&gt;&lt;/<span style="color: #2f6f9f;">script</span>&gt;
+&lt;<span style="color: #2f6f9f;">script</span> <span style="color: #7D9029">src </span><span style="color: #666666">=</span> <span style="color: #BA2121">"https://webobook.com/asset/c:VIEW_API_KEY,bg"</span>&gt;&lt;/<span style="color: #2f6f9f;">script</span>&gt;
+&lt;/<span style="color: #2f6f9f;">body</span>&gt;
+&lt;/<span style="color: #2f6f9f;">html</span>&gt;
+</pre></figure>
+
+### Example of integrating EvoVR Player by loading the virtual tour in a modal window.
+
+<p>If you want to load the virtual tour after clicking a button in a full-screen modal window, you can use a custom button or the built-in widget.</p>
+
+<p>For a custom button you need to set the evovr-tour-loader class to the desired html element and set the attributes <code><span class="na">showIFrame=</span><span class="s">"false"</span></code> and <code><span class="na">showGadget=</span><span class="s">"false"</span></code>.</p>
+
+<figure class="highlight" style="background: #f8f8f8"><pre style="line-height: 125%"><span></span><span style="color: #BC7A00">&lt;!doctype html&gt;</span>
+&lt;<span style="color: #2f6f9f;">html</span>&gt;
+&lt;<span style="color: #2f6f9f;">head</span>&gt;
+&lt;<span style="color: #2f6f9f;">meta</span> <span style="color: #7D9029">charset</span><span style="color: #666666">=</span><span style="color: #BA2121">"utf-8"</span>&gt;
+&lt;<span style="color: #2f6f9f;">title</span>&gt;EvoVR-Player:Test&lt;/<span style="color: #2f6f9f;">title</span>&gt;
+&lt;<span style="color: #2f6f9f;">link</span> <span style="color: #7D9029">rel</span><span style="color: #666666">=</span><span style="color: #BA2121">"stylesheet"</span> <span style="color: #7D9029">href</span><span style="color: #666666">=</span><span style="color: #BA2121">"https://webobook.com/css/evovr-preview.css"</span>&gt;
+&lt;/<span style="color: #2f6f9f;">head</span>&gt;
+&lt;<span style="color: #2f6f9f;">body</span>&gt;
+&lt;<span style="color: #2f6f9f;">button</span> <span style="color: #7D9029">class</span><span style="color: #666666">=</span><span style="color: #BA2121">"evovr-tour-loader"</span> <span style="color: #7D9029">postid</span><span style="color: #666666">=</span><span style="color: #BA2121">"101"</span> <span style="color: #7D9029">showIFrame</span><span style="color: #666666">=</span><span style="color: #BA2121">"false"</span> <span style="color: #7D9029">showGadget</span><span style="color: #666666">=</span><span style="color: #BA2121">"false"</span>&gt;&lt;/<span style="color: #2f6f9f;">button</span>&gt;
+&lt;<span style="color: #2f6f9f;">script</span> <span style="color: #7D9029">src </span><span style="color: #666666">=</span> <span style="color: #BA2121">"https://webobook.com/asset/af:VIEW_API_KEY"</span>&gt;&lt;/<span style="color: #2f6f9f;">script</span>&gt;
+&lt;<span style="color: #2f6f9f;">script</span> <span style="color: #7D9029">src </span><span style="color: #666666">=</span> <span style="color: #BA2121">"https://webobook.com/asset/c:VIEW_API_KEY,bg"</span>&gt;&lt;/<span style="color: #2f6f9f;">script</span>&gt;
+&lt;/<span style="color: #2f6f9f;">body</span>&gt;
+&lt;/<span style="color: #2f6f9f;">html</span>&gt;
+</pre></figure>
+
+<p>To use the built-in widget, which includes an icon and a button below it, you must set <code><span class="na">showIFrame=</span><span class="s">"false"</span></code> and <code><span class="na">showGadget=</span><span class="s">"true"</span></code>.
+The gadget can be customized, display an icon and a button, or display a button only. You can change the color of the button from the preset ones.
+You can see the widget options in the EvoVR editor settings table.</p>
+
+<figure class="highlight" style="background: #f8f8f8"><pre style="line-height: 125%"><span></span><span style="color: #BC7A00">&lt;!doctype html&gt;</span>
+&lt;<span style="color: #2f6f9f;">html</span>&gt;
+&lt;<span style="color: #2f6f9f;">head</span>&gt;
+&lt;<span style="color: #2f6f9f;">meta</span> <span style="color: #7D9029">charset</span><span style="color: #666666">=</span><span style="color: #BA2121">"utf-8"</span>&gt;
+&lt;<span style="color: #2f6f9f;">title</span>&gt;EvoVR-Player:Test&lt;/<span style="color: #2f6f9f;">title</span>&gt;
+&lt;<span style="color: #2f6f9f;">link</span> <span style="color: #7D9029">rel</span><span style="color: #666666">=</span><span style="color: #BA2121">"stylesheet"</span> <span style="color: #7D9029">href</span><span style="color: #666666">=</span><span style="color: #BA2121">"https://webobook.com/css/evovr-preview.css"</span>&gt;
+&lt;/<span style="color: #2f6f9f;">head</span>&gt;
+&lt;<span style="color: #2f6f9f;">body</span>&gt;
+&lt;<span style="color: #2f6f9f;">div</span> <span style="color: #7D9029">class</span><span style="color: #666666">=</span><span style="color: #BA2121">"evovr-tour-loader"</span> <span style="color: #7D9029">postid</span><span style="color: #666666">=</span><span style="color: #BA2121">"101"</span> <span style="color: #7D9029">showIFrame</span><span style="color: #666666">=</span><span style="color: #BA2121">"false"</span> <span style="color: #7D9029">showGadget</span><span style="color: #666666">=</span><span style="color: #BA2121">"true"</span> <span style="color: #7D9029">buttonColor</span><span style="color: #666666">=</span><span style="color: #BA2121">"gray"</span> <span style="color: #7D9029">showIcon</span><span style="color: #666666">=</span><span style="color: #BA2121">"true"</span> <span style="color: #7D9029">text</span><span style="color: #666666">=</span><span style="color: #BA2121">"View the virtual tour"</span> <span style="color: #7D9029">style</span><span style="color: #666666">=</span><span style="color: #BA2121">"width:250px; text-align:center;"</span>&gt;&lt;/<span style="color: #2f6f9f;">div</span>&gt;
+&lt;<span style="color: #2f6f9f;">script</span> <span style="color: #7D9029">src </span><span style="color: #666666">=</span> <span style="color: #BA2121">"https://webobook.com/asset/af:VIEW_API_KEY"</span>&gt;&lt;/<span style="color: #2f6f9f;">script</span>&gt;
+&lt;<span style="color: #2f6f9f;">script</span> <span style="color: #7D9029">src </span><span style="color: #666666">=</span> <span style="color: #BA2121">"https://webobook.com/asset/c:VIEW_API_KEY,bg"</span>&gt;&lt;/<span style="color: #2f6f9f;">script</span>&gt;
+&lt;/<span style="color: #2f6f9f;">body</span>&gt;
+&lt;/<span style="color: #2f6f9f;">html</span>&gt;
+</pre></figure>
