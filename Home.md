@@ -212,7 +212,7 @@ or with With jQuery
 </ol>
 
 ### Step 1: Add the CSS link
-
+<p>Copy and paste the <code class="highlighter-rouge">&lt;link&gt;</code> styles into the <code class="highlighter-rouge">&lt;head&gt;</code> section of your page.</p>
 <figure class="highlight"><pre><code class="language-html" data-lang="html"><span class="nt">&lt;link</span> <span class="na">rel=</span><span class="s">"stylesheet"</span> <span class="na">href=</span><span class="s">"https://webobook.com/css/evovr-preview.css"</span><span class="nt">&gt;</span></code></pre></figure>
 
 ### Step 2: Add the JS links, authenticate the application and set the language
