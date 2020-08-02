@@ -181,3 +181,215 @@ or with With jQuery
                 </tbody>
               </table>
 
+### Try it yourself
+
+<p>Copy the code below and create a test page on your site to experiment.</p>
+<p>Be sure to generate <a target="_blank" href="http://webobook.com/register-domain"><strong>API keys</strong></a> for your domain and place the corresponding keys in place of <code><span class="s">"VIEW_API_KEY"</span></code> и <code><span class="s">"EDIT_API_KEY"</span></code> in the JS connection.</p>
+
+<figure class="highlight" style="background: #f8f8f8"><pre style="line-height: 125%"><span></span><span style="color: #BC7A00">&lt;!doctype html&gt;</span>
+&lt;<span style="color: #2f6f9f;">html</span>&gt;
+&lt;<span style="color: #2f6f9f;">head</span>&gt;
+&lt;<span style="color: #2f6f9f;">meta</span> <span style="color: #7D9029">charset</span><span style="color: #666666">=</span><span style="color: #BA2121">"utf-8"</span>&gt;
+&lt;<span style="color: #2f6f9f;">title</span>&gt;EvoVR-Editor:Test&lt;/<span style="color: #2f6f9f;">title</span>&gt;
+&lt;<span style="color: #2f6f9f;">link</span> <span style="color: #7D9029">rel</span><span style="color: #666666">=</span><span style="color: #BA2121">"stylesheet"</span> <span style="color: #7D9029">href</span><span style="color: #666666">=</span><span style="color: #BA2121">"https://webobook.com/css/evovr.css"</span>&gt;
+&lt;/<span style="color: #2f6f9f;">head</span>&gt;
+&lt;<span style="color: #2f6f9f;">body</span>&gt;
+&lt;<span style="color: #2f6f9f;">div</span> <span style="color: #7D9029">class</span><span style="color: #666666">=</span><span style="color: #BA2121">"evovr-tour-editor"</span> <span style="color: #7D9029">postid</span><span style="color: #666666">=</span><span style="color: #BA2121">"101"</span> <span style="color: #7D9029">buttonColor</span><span style="color: #666666">=</span><span style="color: #BA2121">"gray"</span> <span style="color: #7D9029">showGadget</span><span style="color: #666666">=</span><span style="color: #BA2121">"true"</span> <span style="color: #7D9029">showIcon</span><span style="color: #666666">=</span><span style="color: #BA2121">"true"</span> <span style="color: #7D9029">editText</span><span style="color: #666666">=</span><span style="color: #BA2121">"Create a tour"</span> <span style="color: #7D9029">createText</span><span style="color: #666666">=</span><span style="color: #BA2121">"Edit tour"</span> &gt;Open&lt;/<span style="color: #2f6f9f;">div</span>&gt;
+&lt;<span style="color: #2f6f9f;">script</span> <span style="color: #7D9029">src </span><span style="color: #666666">=</span> <span style="color: #BA2121">"https://webobook.com/asset/af:VIEW_API_KEY"</span>&gt;&lt;/<span style="color: #2f6f9f;">script</span>&gt;
+&lt;<span style="color: #2f6f9f;">script</span> <span style="color: #7D9029">src </span><span style="color: #666666">=</span> <span style="color: #BA2121">"https://webobook.com/api/asset/u:VIEW_API_KEY,EDIT_API_KEY,en"</span>&gt;&lt;/<span style="color: #2f6f9f;">script</span>&gt;
+&lt;/<span style="color: #2f6f9f;">body</span>&gt;
+&lt;/<span style="color: #2f6f9f;">html</span>&gt;
+</pre></figure>
+
+## EvoVR Player integration
+
+<p>There are three steps to integrating the EvoVR Player. The integration of the player should be in the public part of your site where your ads or posts are displayed to the end user.</p>
+
+<ol>
+  <li>Step 1: Add the CSS link.</li>
+  <li>Step 2: Add the JS links, authenticate the application and specify the language.</li>
+  <li>Step 3: Add an HTML tag and make the necessary settings.</li>
+</ol>
+
+### Step 1: Add the CSS link
+
+<figure class="highlight"><pre><code class="language-html" data-lang="html"><span class="nt">&lt;link</span> <span class="na">rel=</span><span class="s">"stylesheet"</span> <span class="na">href=</span><span class="s">"https://webobook.com/css/evovr-preview.css"</span><span class="nt">&gt;</span></code></pre></figure>
+
+### Step 2: Add the JS links, authenticate the application and set the language
+
+<p><strong>Step 2-1: </strong> Paste <code class="highlighter-rouge">&lt;script&gt;</code> at the bottom of your pages, just before the closing <code class="highlighter-rouge">&lt;/body&gt;</code> tag, to enable them.<br>
+	</p>
+<p style="color:red">Important!</p>
+<p>If you have integrated <strong>jQuery</strong> on your site, use the code from the <strong>"Without jQuery"</strong> tab.<br>
+If you do not have integrated <strong>jQuery</strong> on your site, use the code from the <strong>"With jQuery"</strong> tab.<br>
+In order for EvoVR to work, you need the jQuery library, but if you are already loading it on your site, you need to put the javascript link, which is without the jQuery library. <br>
+<span class="nt">&lt;script</span> <span class="na">src=</span><span class="s">"https://webobook.com/asset/as:VIEW_API_KEY"</span><span class="nt">&gt;&lt;/script&gt;</span> - Without jQuery <br>
+<span class="nt">&lt;script</span> <span class="na">src=</span><span class="s">"https://webobook.com/asset/af:VIEW_API_KEY"</span><span class="nt">&gt;&lt;/script&gt;</span> - With jQuery
+</p>
+
+Without jQuery
+<figure class="highlight" style="margin: 0px;"><pre><code class="language-html" data-lang="html"><span class="nt">&lt;script</span> <span class="na">src=</span><span class="s">"https://webobook.com/asset/as:VIEW_API_KEY"</span><span class="nt">&gt;&lt;/script&gt;</span>
+<span class="nt">&lt;script</span> <span class="na">src=</span><span class="s">"https://webobook.com/asset/c:VIEW_API_KEY,YOUR_LANGULAGE"</span><span class="nt">&gt;&lt;/script&gt;</span></code></pre></figure>
+
+or with With jQuery
+<figure class="highlight" style="margin: 0px;"><pre><code class="language-html" data-lang="html"><span class="nt">&lt;script</span> <span class="na">src=</span><span class="s">"https://webobook.com/asset/af:VIEW_API_KEY"</span><span class="nt">&gt;&lt;/script&gt;</span>
+<span class="nt">&lt;script</span> <span class="na">src=</span><span class="s">"https://webobook.com/asset/c:VIEW_API_KEY,YOUR_LANGULAGE"</span><span class="nt">&gt;&lt;/script&gt;</span></code></pre></figure>
+
+<p><strong>Step 2-2:</strong> Follow these steps to get an API key if you dont already have and verify EvoVR Player:</p>
+
+<ol>
+  <li>Go to the <a target="_blank" href="http://webobook.com/register-domain"><strong>API Keys</strong></a> tab in <strong>Account settings</strong>.</li>
+  <li>(If you have already generated an API key for your site, skip this step.) If you have not yet generated an API key for your site, in the <strong>Domain name</strong> field, enter the domain name for which you want to generate an API key..</li>
+  <li>(If you have already generated an API key for your site, skip this step.) Click <strong>Add</strong> to generate API keys for the specified domain.</li>
+  <li>From the list below, copy the first API key from the <strong>View token</strong> column and paste it in place of <code><span class="s">"VIEW_API_KEY"</span></code> in the two JS links you posted on your site.</li>
+</ol>
+
+<p><strong>Стъпка 2-3: </strong> Set the language of the application.</p>
+
+<p>
+  To set the application language, replace <code><span class="s">"YOUR_LANGULAGE"</span></code> with the corresponding value from the Language code column in the table below.
+</p>
+
+<table>
+                <thead>
+                  <tr>
+                    <th style="width:25%">Language code</th>
+                    <th style="width:75%">The language</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><code class="highlighter-rouge"><code><span class="na">en</span></code></code></td>
+                    <td>English</td>
+                  </tr>
+                  <tr>
+                    <td><code class="highlighter-rouge"><code><span class="na">bg</span></code></code></td>
+                    <td>Bulgarian</td>
+                  </tr>
+                </tbody>
+              </table>
+
+### Step 3: Add an HTML tag and make the necessary settings
+
+<p><strong>Step 3-1: </strong>Put the following <code class="highlighter-rouge">&lt;html&gt;</code> on your page where you want EvoVR Player to appear.</p>
+
+<figure class="highlight"><pre><code class="language-html" data-lang="html"><span class="nt">&lt;div </span><span class="na">class=</span><span class="s">"evovr-tour-loader"</span> <span class="na">postid=</span><span class="s">"POST_ID"</span> <span class="na">showIFrame=</span><span class="s">"true"</span> <span class="na">showGadget=</span><span class="s">"false"</span> <span class="na">showIcon=</span><span class="s">"false"</span> <span class="na">buttonColor=</span><span class="s">""</span> <span class="na">text=</span><span class="s">""</span> <span class="na">style=</span><span class="s">"width:250px; text-align:center;"</span><span class="nt">&gt;&lt;/div&gt;</span>
+</code></pre></figure>
+
+<p>This embedding method will load the virtual tour in Iframe directly. If you dont want the virtual tour to load directly, see the <a href="#SettingsPlayer">advanced settings</a> table or other embedding examples in the <a href="#examples">examples section</a>.</p>
+
+<p><strong>Step 3-2: </strong> Set a value for  <code><span class="na">postid</span></code> and make the desired settings.
+	</p>
+<p>Submitting a value to <code><span class="na">postid</span></code> is required, <code><span class="na">postid</span></code> postid initializes the virtual tour.</p>
+<p> For <code><span class="na">postid</span></code> you can set a variable with the ID number of your ad or post. Put the variable in place of the <span class="s">"POST_ID"</span>.</p>
+
+### Additional settings for EvoVR Player:
+
+<p>Check if the virtual tour is published.</p>
+
+<figure class="highlight" style="margin: 0px;"><pre><code class="language-html" data-lang="html"><span class="s">https://webobook.com/public/ct:VIEW_API_KEY,</span><span class="s">POST_ID</span></code></pre></figure>
+
+<p>
+This URL returns the status of the virtual tour in XML format.<br>
+If the result is 0 the virtual tour is not published if the result is 1 the virtual tour is published.<br>
+1. Insert your <strong>API key</strong> from the <strong>View token</strong> in place of <code><span class="s">"VIEW_API_KEY"</span></code>.<br>
+2. Put your ad or <strong>post ID</strong> in place of <code><span class="s">"POST_ID"</span></code>.
+</p>
+
+<table>
+                <thead>
+                  <tr>
+                    <th>Settings</th>
+                    <th>Description</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><code class="highlighter-rouge"><code><span class="na">class=</span><span class="s">"evovr-tour-loader"</span></code></code></td>
+                    <td>
+					Class of the element that calls EvoVR Player. EvoVR Player can be called from any html element with class "evovr-tour-loader".
+<br>
+                    Type: <code>string</code><br>
+                    Example: <code><span class="na">class=</span><span class="s">"evovr-tour-loader"</span></code>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><code class="highlighter-rouge"><a href="#postid"> <code><span class="na">postid</span></code></a></code></td>
+                    <td>
+					Your ad or post ID. Replace the <code><span class="s">POST_ID</span></code> with the ID of your ad or post.
+<br>
+                    Type: <code>string</code><br>
+                    Example: <code><span class="na">postid=</span><span class="s">"1000"</span></code>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><code class="highlighter-rouge"><a href="#postid"> <code><span class="na">showIFrame</span></code></a></code></td>
+                    <td>
+					Loads the virtual tour in the iframe.<br>
+                    Type: <code>Boolean</code><br>
+                    Example: <code>false, true</code><br>
+                    Example: <code><span class="na">showIFrame=</span><span class="s">"true"</span></code>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><code class="highlighter-rouge"><code><span class="na">showGadget</span></code></code></td>
+                    <td>
+					Widget that includes a button and icon for EvoVR - Player. <code><span class="na">showGadget</span></code> can have values of <code><span class="s">false</span></code> (disable the widget) or <code><span class="s">true</span></code> (enable the widget).<br> When the widget is activated, the virtual tour opens in a modal window after clicking on it. <br>
+Dependencies: <span class="na">showIFrame</span> must be <code><span class="s">false</span></code>, for the widget to activate.<br>
+                    Type: <code>Boolean</code><br>
+                    Example: <code>false, true</code><br>
+                    Default: <code>false</code><br>
+                    Example: <code><span class="na">showGadget=</span><span class="s">"true"</span></code>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><code class="highlighter-rouge"><code><span class="na">buttonColor</span></code></code></td>
+                    <td>
+					If the widget is enabled (<span class="na">showGadget=</span><span class="s">"true"</span>) you can adjust the color of the button. Possible values for <code><span class="na">buttonColor</span></code> are <code><span class="s">gray, blue, gray, green, red</span></code>.<br>
+                    Type: <code>string</code><br>
+                    Example: <code>blue, gray, green, red</code><br>
+                    Default: <code>gray</code><br>
+                    Example: <code><span class="na">buttonColor=</span><span class="s">"blue"</span></code>
+                    </td>
+                  </tr>
+                   <tr>
+                    <td><code class="highlighter-rouge"><code><span class="na">showIcon</span></code></code></td>
+                    <td>
+					If the widget is enabled (<span class="na">showGadget=</span><span class="s">"true"</span>), you can set whether to display an icon in the widget. Possible values are <code><span class="s">false</span></code> (does not show an icon) or <code><span class="s">true</span></code> (shows an icon).<br>
+                    Type: <code>Boolean</code><br>
+                    Example: <code>false, true</code><br>
+                    Default: <code>true</code><br>
+                    Example: <code><span class="na">showIcon=</span><span class="s">"true"</span></code>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><code class="highlighter-rouge"><code><span class="na">text</span></code></code></td>
+                    <td>
+					If the widget is enabled (<code><span class="na">showGadget=</span><span class="s">"true"</span></code>), you can place custom text on the button in the widget to view the virtual tour.<br>
+                    Type: <code>string</code><br>
+                    Example: <code><span class="na">text=</span><span class="s">"View the virtual tour"</span></code>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+
+### Try it yourself
+
+<p>Copy the code below and create a test page on your site to experiment.</p>
+
+<p>Remember to generate <a target="_blank" href="http://webobook.com/register-domain"><strong>API keys</strong></a> (if you havent already) for your domain and place the appropriate key in place of <code><span class="s">"VIEW_API_KEY"</span></code> in the JS connection.</p>
+
+<figure class="highlight" style="background: #f8f8f8"><pre style="line-height: 125%"><span></span><span style="color: #BC7A00">&lt;!doctype html&gt;</span>
+&lt;<span style="color: #2f6f9f;">html</span>&gt;
+&lt;<span style="color: #2f6f9f;">head</span>&gt;
+&lt;<span style="color: #2f6f9f;">meta</span> <span style="color: #7D9029">charset</span><span style="color: #666666">=</span><span style="color: #BA2121">"utf-8"</span>&gt;
+&lt;<span style="color: #2f6f9f;">title</span>&gt;EvoVR-Player:Test&lt;/<span style="color: #2f6f9f;">title</span>&gt;
+&lt;<span style="color: #2f6f9f;">link</span> <span style="color: #7D9029">rel</span><span style="color: #666666">=</span><span style="color: #BA2121">"stylesheet"</span> <span style="color: #7D9029">href</span><span style="color: #666666">=</span><span style="color: #BA2121">"https://webobook.com/css/evovr-preview.css"</span>&gt;
+&lt;/<span style="color: #2f6f9f;">head</span>&gt;
+&lt;<span style="color: #2f6f9f;">body</span>&gt;
+&lt;<span style="color: #2f6f9f;">div</span> <span style="color: #7D9029">class</span><span style="color: #666666">=</span><span style="color: #BA2121">"evovr-tour-loader"</span> <span style="color: #7D9029">postid</span><span style="color: #666666">=</span><span style="color: #BA2121">"101"</span> <span style="color: #7D9029">showIFrame</span><span style="color: #666666">=</span><span style="color: #BA2121">"true"</span> <span style="color: #7D9029">style</span><span style="color: #666666">=</span><span style="color: #BA2121">"width:100%; height:100%"</span>&gt;&lt;/<span style="color: #2f6f9f;">div</span>&gt;
+&lt;<span style="color: #2f6f9f;">script</span> <span style="color: #7D9029">src </span><span style="color: #666666">=</span> <span style="color: #BA2121">"https://webobook.com/asset/af:VIEW_API_KEY"</span>&gt;&lt;/<span style="color: #2f6f9f;">script</span>&gt;
+&lt;<span style="color: #2f6f9f;">script</span> <span style="color: #7D9029">src </span><span style="color: #666666">=</span> <span style="color: #BA2121">"https://webobook.com/asset/c:VIEW_API_KEY,bg"</span>&gt;&lt;/<span style="color: #2f6f9f;">script</span>&gt;
+&lt;/<span style="color: #2f6f9f;">body</span>&gt;
+&lt;/<span style="color: #2f6f9f;">html</span>&gt;
+</pre></figure>
