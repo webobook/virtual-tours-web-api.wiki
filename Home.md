@@ -184,7 +184,7 @@ or with With jQuery
 ### Try it yourself
 
 <p>Copy the code below and create a test page on your site to experiment.</p>
-<p>Be sure to generate <a target="_blank" href="http://webobook.com/register-domain"><strong>API keys</strong></a> for your domain and place the corresponding keys in place of <code><span class="s">"VIEW_API_KEY"</span></code> и <code><span class="s">"EDIT_API_KEY"</span></code> in the JS connection.</p>
+<p>Be sure to generate <a target="_blank" href="http://webobook.com/register-domain"><strong>API keys</strong></a> for your domain and place the corresponding keys in place of <code><span class="s">"VIEW_API_KEY"</span></code> and <code><span class="s">"EDIT_API_KEY"</span></code> in the JS connection.</p>
 
 <figure class="highlight" style="background: #f8f8f8"><pre style="line-height: 125%"><span></span><span style="color: #BC7A00">&lt;!doctype html&gt;</span>
 &lt;<span style="color: #2f6f9f;">html</span>&gt;
