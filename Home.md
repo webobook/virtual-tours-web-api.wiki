@@ -6,7 +6,7 @@
 
 ## Introduction
 
-Looking for a quick and easy way to integrate Virtual Tours & Virtual Reality and immersive virtual reality into your website or blog? Use the EvoVR API provided by WeboBook.
+Looking for a quick and easy way to integrate virtual tours and immersive virtual reality into your website or blog? Use the EvoVR API provided by WeboBook.
 
 EevoVr is a tool for creating and visualizing virtual tours with immersive virtual reality, it can be integrated into any site or portal with multiple accounts via API.
 
