@@ -385,7 +385,7 @@ Dependencies: <span class="na">showIFrame</span> must be <code><span class="s">f
 &lt;<span style="color: #2f6f9f;">html</span>&gt;
 &lt;<span style="color: #2f6f9f;">head</span>&gt;
 &lt;<span style="color: #2f6f9f;">meta</span> <span style="color: #7D9029">charset</span><span style="color: #666666">=</span><span style="color: #BA2121">"utf-8"</span>&gt;
-&lt;<span style="color: #2f6f9f;">title</span>&gt;EvoVR-Player:Test&lt;/<span style="color: #2f6f9f;">title</span>&gt;
+&lt;<span style="color: #2f6f9f;">title</span>&gt;EvoVR Virtual Tour Player:Test&lt;/<span style="color: #2f6f9f;">title</span>&gt;
 &lt;<span style="color: #2f6f9f;">link</span> <span style="color: #7D9029">rel</span><span style="color: #666666">=</span><span style="color: #BA2121">"stylesheet"</span> <span style="color: #7D9029">href</span><span style="color: #666666">=</span><span style="color: #BA2121">"https://webobook.com/css/evovr-preview.css"</span>&gt;
 &lt;/<span style="color: #2f6f9f;">head</span>&gt;
 &lt;<span style="color: #2f6f9f;">body</span>&gt;
@@ -458,7 +458,7 @@ The example below will visualize the widget with all possible attributes.</p>
 &lt;<span style="color: #2f6f9f;">html</span>&gt;
 &lt;<span style="color: #2f6f9f;">head</span>&gt;
 &lt;<span style="color: #2f6f9f;">meta</span> <span style="color: #7D9029">charset</span><span style="color: #666666">=</span><span style="color: #BA2121">"utf-8"</span>&gt;
-&lt;<span style="color: #2f6f9f;">title</span>&gt;EvoVR-Player:Test&lt;/<span style="color: #2f6f9f;">title</span>&gt;
+&lt;<span style="color: #2f6f9f;">title</span>&gt;EvoVR Virtual Tour Player:Test&lt;/<span style="color: #2f6f9f;">title</span>&gt;
 &lt;<span style="color: #2f6f9f;">link</span> <span style="color: #7D9029">rel</span><span style="color: #666666">=</span><span style="color: #BA2121">"stylesheet"</span> <span style="color: #7D9029">href</span><span style="color: #666666">=</span><span style="color: #BA2121">"https://webobook.com/css/evovr-preview.css"</span>&gt;
 &lt;/<span style="color: #2f6f9f;">head</span>&gt;
 &lt;<span style="color: #2f6f9f;">body</span>&gt;
@@ -479,7 +479,7 @@ The example below will visualize the widget with all possible attributes.</p>
 &lt;<span style="color: #2f6f9f;">html</span>&gt;
 &lt;<span style="color: #2f6f9f;">head</span>&gt;
 &lt;<span style="color: #2f6f9f;">meta</span> <span style="color: #7D9029">charset</span><span style="color: #666666">=</span><span style="color: #BA2121">"utf-8"</span>&gt;
-&lt;<span style="color: #2f6f9f;">title</span>&gt;EvoVR-Player:Test&lt;/<span style="color: #2f6f9f;">title</span>&gt;
+&lt;<span style="color: #2f6f9f;">title</span>&gt;EvoVR Virtual Tour Player:Test&lt;/<span style="color: #2f6f9f;">title</span>&gt;
 &lt;<span style="color: #2f6f9f;">link</span> <span style="color: #7D9029">rel</span><span style="color: #666666">=</span><span style="color: #BA2121">"stylesheet"</span> <span style="color: #7D9029">href</span><span style="color: #666666">=</span><span style="color: #BA2121">"https://webobook.com/css/evovr-preview.css"</span>&gt;
 &lt;/<span style="color: #2f6f9f;">head</span>&gt;
 &lt;<span style="color: #2f6f9f;">body</span>&gt;
@@ -498,7 +498,7 @@ You can see the widget options in the EvoVR Virtual Tour Creator settings table.
 &lt;<span style="color: #2f6f9f;">html</span>&gt;
 &lt;<span style="color: #2f6f9f;">head</span>&gt;
 &lt;<span style="color: #2f6f9f;">meta</span> <span style="color: #7D9029">charset</span><span style="color: #666666">=</span><span style="color: #BA2121">"utf-8"</span>&gt;
-&lt;<span style="color: #2f6f9f;">title</span>&gt;EvoVR-Player:Test&lt;/<span style="color: #2f6f9f;">title</span>&gt;
+&lt;<span style="color: #2f6f9f;">title</span>&gt;EvoVR Virtual Tour Player:Test&lt;/<span style="color: #2f6f9f;">title</span>&gt;
 &lt;<span style="color: #2f6f9f;">link</span> <span style="color: #7D9029">rel</span><span style="color: #666666">=</span><span style="color: #BA2121">"stylesheet"</span> <span style="color: #7D9029">href</span><span style="color: #666666">=</span><span style="color: #BA2121">"https://webobook.com/css/evovr-preview.css"</span>&gt;
 &lt;/<span style="color: #2f6f9f;">head</span>&gt;
 &lt;<span style="color: #2f6f9f;">body</span>&gt;
