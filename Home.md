@@ -12,21 +12,21 @@ EevoVr is a tool for creating and visualizing virtual tours with immersive virtu
 
 ## API integration
 
-EvoVr consists of two parts, EvoVR Editor and EvoVR Player. The integration of EvoVR Editor and EvoVR Player is done separately.
+EvoVr consists of two parts, [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours) and [Evo Virtual Tour Player](https://webobook.com/api-virtual-tours). The integration of [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours) and EvoVR Player is done separately.
 
-EvoVR Editor is the tool used to create and edit virtual tours. Integrates in the administrative part of the site, where ads or posts are created or edited.
+[Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours) is the tool used to create and edit virtual tours. Integrates in the administrative part of the site, where ads or posts are created or edited.
 
 EvoVR Player is the player that visualizes virtual tours in front of the end user. It must be integrated in the public part of the site, where ads or posts are displayed to end users.
 
 The architecture of EvoVR is built so that it can be integrated into any type of site, both in blogs or corporate sites and in large portals with multiple separate accounts.
 
-## EvoVR Editor integration
+## [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours) integration
 
-There are three steps to add an EvoVR Editor.
+There are three steps to add an [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours).
 
 Editor integration should be in the admin panel of your site where your ads or posts are created and edited.
 
-There are three steps to add an EvoVR Editor.
+There are three steps to add an [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours).
 
 Editor integration should be in the admin panel of your site where your ads or posts are created and edited.
 
@@ -120,7 +120,7 @@ or with With jQuery
                 <tr>
                     <td><code class="highlighter-rouge"><code><span class="na">class=</span><span class="s">"evovr-tour-editor"</span></code></code></td>
                     <td>
-					Class of the element that calls EvoVR Editor. EvoVR Editor can be called from any html element with class "evovr-tour-editor".
+					Class of the element that calls [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours). [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours) can be called from any html element with class "evovr-tour-editor".
 <br>
                     Type: <code>string</code><br>
                     Example: <code><span class="na">class=</span><span class="s">"evovr-tour-editor"</span></code>
@@ -409,9 +409,9 @@ In this way, each individual user will be able to independently manage their vir
 <p>You can experiment with the examples below.<br>
 Be sure to generate API keys (if you havent already) for your domain and insert the appropriate key.</p>
 
-### Example of integrating EvoVR Editor without using the widget.
+### Example of integrating [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours) without using the widget.
 
-<p>You can call EvoVR Editor from any html element with class <code><span class="s">"evovr-tour-editor"</span></code> and set <code><span class="na">showGadget=</span><span class="s">"false"</span></code>.</p>
+<p>You can call [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours) from any html element with class <code><span class="s">"evovr-tour-editor"</span></code> and set <code><span class="na">showGadget=</span><span class="s">"false"</span></code>.</p>
 
 <figure class="highlight" style="background: #f8f8f8"><pre style="line-height: 125%"><span></span><span style="color: #BC7A00">&lt;!doctype html&gt;</span>
 &lt;<span style="color: #2f6f9f;">html</span>&gt;
@@ -428,11 +428,11 @@ Be sure to generate API keys (if you havent already) for your domain and insert 
 &lt;/<span style="color: #2f6f9f;">html</span>&gt;
 </pre></figure>
 
-### Example of integrating EvoVR Editor using the widget.
+### Example of integrating [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours) using the widget.
 
-<p>You can use the widget, which includes an icon and a button below it, to open the EvoVR Editor.<br>
+<p>You can use the widget, which includes an icon and a button below it, to open the [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours).<br>
 The widget can be customized, display icon and button or just a button. You can change the color of the button from the preset ones.<br>
-You can see the widget setup options in the EvoVR Editor settings table.<br>
+You can see the widget setup options in the [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours) settings table.<br>
 The example below will visualize the widget with all possible attributes.</p>
 
 <figure class="highlight" style="background: #f8f8f8"><pre style="line-height: 125%"><span></span><span style="color: #BC7A00">&lt;!doctype html&gt;</span>
@@ -492,7 +492,7 @@ The example below will visualize the widget with all possible attributes.</p>
 
 <p>To use the built-in widget, which includes an icon and a button below it, you must set <code><span class="na">showIFrame=</span><span class="s">"false"</span></code> and <code><span class="na">showGadget=</span><span class="s">"true"</span></code>.
 The gadget can be customized, display an icon and a button, or display a button only. You can change the color of the button from the preset ones.
-You can see the widget options in the EvoVR editor settings table.</p>
+You can see the widget options in the [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours) settings table.</p>
 
 <figure class="highlight" style="background: #f8f8f8"><pre style="line-height: 125%"><span></span><span style="color: #BC7A00">&lt;!doctype html&gt;</span>
 &lt;<span style="color: #2f6f9f;">html</span>&gt;
