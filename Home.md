@@ -336,7 +336,7 @@ If the result is 0 the virtual tour is not published if the result is 1 the virt
                   <tr>
                     <td><code class="highlighter-rouge"><code><span class="na">showGadget</span></code></code></td>
                     <td>
-					Widget that includes a button and icon for EvoVR - Player. <code><span class="na">showGadget</span></code> can have values of <code><span class="s">false</span></code> (disable the widget) or <code><span class="s">true</span></code> (enable the widget).<br> When the widget is activated, the virtual tour opens in a modal window after clicking on it. <br>
+					Widget that includes a button and icon for EvoVR Virtual Tour Player. <code><span class="na">showGadget</span></code> can have values of <code><span class="s">false</span></code> (disable the widget) or <code><span class="s">true</span></code> (enable the widget).<br> When the widget is activated, the virtual tour opens in a modal window after clicking on it. <br>
 Dependencies: <span class="na">showIFrame</span> must be <code><span class="s">false</span></code>, for the widget to activate.<br>
                     Type: <code>Boolean</code><br>
                     Example: <code>false, true</code><br>
