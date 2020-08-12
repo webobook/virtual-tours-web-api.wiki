@@ -120,7 +120,7 @@ or with With jQuery
                 <tr>
                     <td><code class="highlighter-rouge"><code><span class="na">class=</span><span class="s">"evovr-tour-editor"</span></code></code></td>
                     <td>
-					Class of the element that calls Evo Virtual Tour Creator. Evo Virtual Tour Creator can be called from any html element with class "evovr-tour-editor".
+					Class of the element that calls **Evo Virtual Tour Creator**. Evo Virtual Tour Creator can be called from any html element with class "evovr-tour-editor".
 <br>
                     Type: <code>string</code><br>
                     Example: <code><span class="na">class=</span><span class="s">"evovr-tour-editor"</span></code>
