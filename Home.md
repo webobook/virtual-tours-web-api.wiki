@@ -1,4 +1,4 @@
-[Complete API documentation for Virtual Tours and Virtual Reality](https://webobook.com/api-virtual-tours)
+[Complete API documentation for Virtual Tours & Virtual Reality](https://webobook.com/api-virtual-tours)
 
 <p>Welcome to the EvoVR documentation - API for integrating virtual tours into web applications!</p>
 
