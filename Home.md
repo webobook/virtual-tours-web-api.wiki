@@ -411,7 +411,7 @@ Be sure to generate API keys (if you havent already) for your domain and insert 
 
 ### Example of integrating [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours) without using the widget.
 
-<p>You can call [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours) from any html element with class <code><span class="s">"evovr-tour-editor"</span></code> and set <code><span class="na">showGadget=</span><span class="s">"false"</span></code>.</p>
+<p>You can call Evo Virtual Tour Creator from any html element with class <code><span class="s">"evovr-tour-editor"</span></code> and set <code><span class="na">showGadget=</span><span class="s">"false"</span></code>.</p>
 
 <figure class="highlight" style="background: #f8f8f8"><pre style="line-height: 125%"><span></span><span style="color: #BC7A00">&lt;!doctype html&gt;</span>
 &lt;<span style="color: #2f6f9f;">html</span>&gt;
@@ -430,9 +430,9 @@ Be sure to generate API keys (if you havent already) for your domain and insert 
 
 ### Example of integrating [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours) using the widget.
 
-<p>You can use the widget, which includes an icon and a button below it, to open the [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours).<br>
+<p>You can use the widget, which includes an icon and a button below it, to open the Evo Virtual Tour Creator.<br>
 The widget can be customized, display icon and button or just a button. You can change the color of the button from the preset ones.<br>
-You can see the widget setup options in the [Evo Virtual Tour Creator](https://webobook.com/api-virtual-tours) settings table.<br>
+You can see the widget setup options in the Evo Virtual Tour Creator settings table.<br>
 The example below will visualize the widget with all possible attributes.</p>
 
 <figure class="highlight" style="background: #f8f8f8"><pre style="line-height: 125%"><span></span><span style="color: #BC7A00">&lt;!doctype html&gt;</span>
